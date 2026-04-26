@@ -1,0 +1,384 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <!-- ===================================================== -->
+    <!-- ===================== COULEURS ====================== -->
+    <!-- ===================================================== -->
+
+    <Color x:Key="PrimaryColor">#1F3A5F</Color>
+    <Color x:Key="PrimaryDark">#162944</Color>
+    <Color x:Key="LightGray">#E6E6E6</Color>
+    <Color x:Key="HeaderGray">#CFCFCF</Color>
+    <Color x:Key="AccentBlue">#2C5282</Color>
+
+    <!-- ===================================================== -->
+    <!-- ===================== PAGE ========================== -->
+    <!-- ===================================================== -->
+
+    <Style TargetType="ContentPage">
+        <Setter Property="BackgroundColor" Value="{StaticResource LightGray}" />
+        <Setter Property="Padding" Value="0" />
+    </Style>
+
+    <!-- ===================================================== -->
+    <!-- ===================== LABELS ======================== -->
+    <!-- ===================================================== -->
+
+    <Style TargetType="Label">
+        <Setter Property="TextColor" Value="Black"/>
+        <Setter Property="FontSize" Value="14"/>
+    </Style>
+
+    <Style x:Key="TitleLabelStyle" TargetType="Label">
+        <Setter Property="FontSize" Value="18"/>
+        <Setter Property="FontAttributes" Value="Bold"/>
+        <Setter Property="TextColor" Value="{StaticResource PrimaryColor}"/>
+    </Style>
+
+    <Style x:Key="HeaderLabelStyle" TargetType="Label">
+        <Setter Property="FontAttributes" Value="Bold"/>
+        <Setter Property="HorizontalTextAlignment" Value="Center"/>
+        <Setter Property="VerticalTextAlignment" Value="Center"/>
+    </Style>
+
+    <!-- ===================================================== -->
+    <!-- ===================== ENTRY ========================= -->
+    <!-- ===================================================== -->
+
+    <Style TargetType="Entry">
+        <Setter Property="TextColor" Value="Black"/>
+        <Setter Property="BackgroundColor" Value="White"/>
+        <Setter Property="HeightRequest" Value="40"/>
+        <Setter Property="FontSize" Value="14"/>
+    </Style>
+
+    <Style x:Key="SearchEntryStyle" TargetType="Entry">
+        <Setter Property="BackgroundColor" Value="#A6A6A6"/>
+        <Setter Property="TextColor" Value="Black"/>
+        <Setter Property="FontAttributes" Value="Bold"/>
+        <Setter Property="HeightRequest" Value="35"/>
+        <Setter Property="Margin" Value="5"/>
+    </Style>
+
+    <!-- ===================================================== -->
+    <!-- ===================== BUTTON ======================== -->
+    <!-- ===================================================== -->
+
+    <Style TargetType="Button">
+        <Setter Property="BackgroundColor" Value="{StaticResource PrimaryColor}"/>
+        <Setter Property="TextColor" Value="White"/>
+        <Setter Property="CornerRadius" Value="8"/>
+        <Setter Property="Padding" Value="10,5"/>
+        <Setter Property="FontAttributes" Value="Bold"/>
+    </Style>
+
+    <Style x:Key="ToolBarButtonStyle" TargetType="Button">
+        <Setter Property="BackgroundColor" Value="{StaticResource PrimaryColor}"/>
+        <Setter Property="TextColor" Value="White"/>
+        <Setter Property="CornerRadius" Value="8"/>
+        <Setter Property="HeightRequest" Value="38"/>
+        <Setter Property="FontSize" Value="14"/>
+        <Setter Property="Padding" Value="10,5"/>
+        <Setter Property="Margin" Value="0,5,0,0"/>
+    </Style>
+
+    <Style x:Key="NewButton"
+           TargetType="Button"
+           BasedOn="{StaticResource ToolBarButtonStyle}">
+        <Setter Property="Margin" Value="10"/>
+        <Setter Property="HeightRequest" Value="32"/>
+        <Setter Property="WidthRequest" Value="129"/>
+    </Style>
+
+    <!-- ===================================================== -->
+    <!-- ===================== LAYOUT ======================== -->
+    <!-- ===================================================== -->
+
+    <Style x:Key="SideBarStyle" TargetType="VerticalStackLayout">
+        <Setter Property="BackgroundColor" Value="{StaticResource PrimaryColor}"/>
+        <Setter Property="WidthRequest" Value="200"/>
+        <Setter Property="Padding" Value="10"/>
+    </Style>
+
+    <Style x:Key="ToolBarStyle" TargetType="HorizontalStackLayout">
+        <Setter Property="BackgroundColor" Value="{StaticResource LightGray}"/>
+        <Setter Property="Padding" Value="10"/>
+        <Setter Property="Spacing" Value="8"/>
+    </Style>
+
+    <Style x:Key="FooterStyle" TargetType="Grid">
+        <Setter Property="BackgroundColor" Value="{StaticResource PrimaryColor}"/>
+        <Setter Property="Padding" Value="10"/>
+        <Setter Property="HeightRequest" Value="40"/>
+    </Style>
+
+    <Style x:Key="MainAreaStyle" TargetType="Grid">
+        <Setter Property="BackgroundColor" Value="{StaticResource LightGray}"/>
+    </Style>
+
+    <Style x:Key="AppHeaderStyle" TargetType="Grid">
+        <Setter Property="BackgroundColor" Value="{StaticResource HeaderGray}"/>
+        <Setter Property="Padding" Value="10"/>
+        <Setter Property="HeightRequest" Value="60"/>
+    </Style>
+
+    <Style x:Key="AppHeaderTitleStyle" TargetType="Label">
+        <Setter Property="FontSize" Value="20"/>
+        <Setter Property="FontAttributes" Value="Bold"/>
+        <Setter Property="TextColor" Value="{StaticResource PrimaryColor}"/>
+        <Setter Property="VerticalOptions" Value="Center"/>
+    </Style>
+
+    <!-- ===================================================== -->
+    <!-- ================= COLLECTION VIEW =================== -->
+    <!-- ===================================================== -->
+
+    <Style TargetType="CollectionView">
+        <Setter Property="Margin" Value="5"/>
+        <Setter Property="SelectionMode" Value="None"/>
+    </Style>
+
+    <Style x:Key="FrameItemStyle" TargetType="Frame">
+        <Setter Property="Margin" Value="5"/>
+        <Setter Property="Padding" Value="5"/>
+        <Setter Property="BorderColor" Value="LightGray"/>
+        <Setter Property="CornerRadius" Value="5"/>
+    </Style>
+
+    <Style x:Key="GridLabelStyle" TargetType="Label">
+        <Setter Property="HorizontalTextAlignment" Value="Center"/>
+        <Setter Property="VerticalTextAlignment" Value="Center"/>
+    </Style>
+
+    <!-- ===================================================== -->
+    <!-- ================= DATA TEMPLATES ==================== -->
+    <!-- ===================================================== -->
+
+    <DataTemplate x:Key="LivreTemplate">
+        <Frame Style="{StaticResource FrameItemStyle}">
+            <Grid ColumnDefinitions="2*,2*,2*,2*"
+              ColumnSpacing="10"
+              VerticalOptions="Center">
+
+                <!-- 🔵 SELECTION -->
+                <Grid.Triggers>
+                    <DataTrigger TargetType="Grid"
+                             Binding="{Binding Source={RelativeSource AncestorType={x:Type CollectionView}}, Path=SelectedItem}"
+                             Value="{Binding .}">
+                        <Setter Property="BackgroundColor" Value="#4A90E2"/>
+                    </DataTrigger>
+                </Grid.Triggers>
+
+                <Label Text="{Binding ID}" Grid.Column="0"
+                   Style="{StaticResource GridLabelStyle}" />
+
+                <Label Text="{Binding Titre}" Grid.Column="1"
+                   Style="{StaticResource GridLabelStyle}" />
+
+                <Label Text="{Binding Auteur}" Grid.Column="2"
+                   Style="{StaticResource GridLabelStyle}" />
+
+                <Label Text="{Binding Disponible}" Grid.Column="3"
+                   Style="{StaticResource GridLabelStyle}" />
+
+            </Grid>
+        </Frame>
+    </DataTemplate>
+
+
+    <DataTemplate x:Key="AuteurTemplate">
+        <Frame Style="{StaticResource FrameItemStyle}">
+            <Grid ColumnDefinitions="2*,2*,2*">
+
+                <Grid.Triggers>
+                    <DataTrigger TargetType="Grid"
+                             Binding="{Binding Source={RelativeSource AncestorType={x:Type CollectionView}}, Path=SelectedItem}"
+                             Value="{Binding .}">
+                        <Setter Property="BackgroundColor" Value="#4A90E2"/>
+                    </DataTrigger>
+                </Grid.Triggers>
+
+                <Label Text="{Binding ID}" Grid.Column="0"
+                   Style="{StaticResource GridLabelStyle}"/>
+
+                <Label Text="{Binding Nom}" Grid.Column="1"
+                   Style="{StaticResource GridLabelStyle}"/>
+
+                <Label Text="{Binding Pays}" Grid.Column="2"
+                   Style="{StaticResource GridLabelStyle}"/>
+
+            </Grid>
+        </Frame>
+    </DataTemplate>
+
+    <DataTemplate x:Key="CategorieTemplate">
+        <Frame Padding="5"
+           Margin="5"
+           BorderColor="LightGray"
+           HasShadow="False"
+           HeightRequest="40">
+
+            <Grid ColumnDefinitions="2*,2*">
+
+                <Grid.Triggers>
+                    <DataTrigger TargetType="Grid"
+                             Binding="{Binding Source={RelativeSource AncestorType={x:Type CollectionView}}, Path=SelectedItem}"
+                             Value="{Binding .}">
+                        <Setter Property="BackgroundColor" Value="#4A90E2"/>
+                    </DataTrigger>
+                </Grid.Triggers>
+
+                <Label Text="{Binding ID}"
+                   Grid.Column="0"
+                   VerticalTextAlignment="Center"
+                   HorizontalTextAlignment="Center" />
+
+                <Label Text="{Binding Nom}"
+                   Grid.Column="1"
+                   VerticalTextAlignment="Center"
+                   HorizontalTextAlignment="Center" />
+
+            </Grid>
+        </Frame>
+    </DataTemplate>
+
+    <DataTemplate x:Key="EditeurTemplate">
+        <Frame Padding="5" Margin="5" BorderColor="LightGray">
+
+            <Grid ColumnDefinitions="2*,2*,2*">
+
+                <Grid.Triggers>
+                    <DataTrigger TargetType="Grid"
+                             Binding="{Binding Source={RelativeSource AncestorType={x:Type CollectionView}}, Path=SelectedItem}"
+                             Value="{Binding .}">
+                        <Setter Property="BackgroundColor" Value="#4A90E2"/>
+                    </DataTrigger>
+                </Grid.Triggers>
+
+                <Label Text="{Binding ID}" Grid.Column="0"
+                   HorizontalTextAlignment="Center"/>
+
+                <Label Text="{Binding Nom}" Grid.Column="1"
+                   HorizontalTextAlignment="Center"/>
+
+                <Label Text="{Binding Adresse}" Grid.Column="2"
+                   HorizontalTextAlignment="Center"/>
+
+            </Grid>
+        </Frame>
+    </DataTemplate>
+
+
+    <DataTemplate x:Key="FicheTemplate">
+        <Frame Padding="5" Margin="5" BorderColor="LightGray">
+
+            <Grid ColumnDefinitions="2*,2*,2*,2*">
+
+                <Grid.Triggers>
+                    <DataTrigger TargetType="Grid"
+                             Binding="{Binding Source={RelativeSource AncestorType={x:Type CollectionView}}, Path=SelectedItem}"
+                             Value="{Binding .}">
+                        <Setter Property="BackgroundColor" Value="#4A90E2"/>
+                    </DataTrigger>
+                </Grid.Triggers>
+
+                <Label Text="{Binding TitreLivre}" Grid.Column="0"
+                   HorizontalTextAlignment="Center"/>
+
+                <Label Text="{Binding ISBN}" Grid.Column="1"
+                   HorizontalTextAlignment="Center"/>
+
+                <Label Text="{Binding NombrePages}" Grid.Column="2"
+                   HorizontalTextAlignment="Center"/>
+
+                <Label Text="{Binding DatePublicationFormatee, StringFormat='{0:dd/MM/yyyy}'}"
+                   Grid.Column="3"
+                   HorizontalTextAlignment="Center"/>
+
+            </Grid>
+        </Frame>
+    </DataTemplate>
+
+    <DataTemplate x:Key="MembreTemplate">
+        <Frame Padding="5" Margin="5" BorderColor="LightGray">
+
+            <Grid ColumnDefinitions="2*,2*,2*,2*">
+
+                <Grid.Triggers>
+                    <DataTrigger TargetType="Grid"
+                             Binding="{Binding Source={RelativeSource AncestorType={x:Type CollectionView}}, Path=SelectedItem}"
+                             Value="{Binding .}">
+                        <Setter Property="BackgroundColor" Value="#4A90E2"/>
+                    </DataTrigger>
+                </Grid.Triggers>
+
+                <Label Text="{Binding ID}" Grid.Column="0"
+                   HorizontalTextAlignment="Center"/>
+
+                <Label Text="{Binding NomComplet}" Grid.Column="1"
+                   HorizontalTextAlignment="Center"/>
+
+                <Label Text="{Binding Email}" Grid.Column="2"
+                   HorizontalTextAlignment="Center"/>
+
+                <Label Text="{Binding DateInscription, StringFormat='{0:dd/MM/yyyy}'}"
+                   Grid.Column="3"
+                   HorizontalTextAlignment="Center"/>
+
+            </Grid>
+        </Frame>
+    </DataTemplate>
+
+    <DataTemplate x:Key="EmpruntTemplate">
+        <Grid ColumnDefinitions="*,*,*,*,*,*">
+
+            <Grid.Triggers>
+                <DataTrigger TargetType="Grid"
+                         Binding="{Binding Source={RelativeSource AncestorType={x:Type CollectionView}}, Path=SelectedItem}"
+                         Value="{Binding .}">
+                    <Setter Property="BackgroundColor" Value="#4A90E2"/>
+                </DataTrigger>
+            </Grid.Triggers>
+
+            <Label Text="{Binding ID}" Grid.Column="0"
+               HorizontalTextAlignment="Center"/>
+
+            <Label Text="{Binding Membre}" Grid.Column="1"
+               HorizontalTextAlignment="Center"/>
+
+            <Label Text="{Binding Livre}" Grid.Column="2"
+               HorizontalTextAlignment="Center"/>
+
+            <Label Text="{Binding RetourPrevue, StringFormat='{0:dd/MM/yyyy}'}"
+               Grid.Column="3"
+               HorizontalTextAlignment="Center"/>
+
+            <Label Text="{Binding RetourEffectif, StringFormat='{0:dd/MM/yyyy}'}"
+               Grid.Column="4"
+               HorizontalTextAlignment="Center"/>
+
+            <Label Text="{Binding Penalty, StringFormat='{0:C}'}"
+               Grid.Column="5"
+               HorizontalTextAlignment="Center"/>
+
+        </Grid>
+    </DataTemplate>
+
+    <!-- ================================================================================================== -->
+    <!-- ================================================================================================== -->
+
+    <Style x:Key="TopMenuBarStyle" TargetType="HorizontalStackLayout">
+        <Setter Property="BackgroundColor" Value="{StaticResource PrimaryColor}"/>
+        <Setter Property="Padding" Value="5"/>
+        <Setter Property="Spacing" Value="5"/>
+    </Style>
+
+    <Style x:Key="GridLabelBoldStyle" TargetType="Label">
+        <Setter Property="FontAttributes" Value="Bold"/>
+        <Setter Property="HorizontalTextAlignment" Value="Center"/>
+    </Style>
+
+    
+</ResourceDictionary>

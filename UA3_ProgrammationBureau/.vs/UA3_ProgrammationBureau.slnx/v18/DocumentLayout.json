@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\la cit\u00E9\\Session hiver\\programmation Bureau\\MesProjets\\UA3_ProgrammationBureau\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BB5706FE-8BA4-E566-CAC8-ED0E752CBFB0}|UA3_ProgrammationBureau\\UA3_ProgrammationBureau.csproj|d:\\la cit\u00E9\\session hiver\\programmation bureau\\mesprojets\\ua3_programmationbureau\\ua3_programmationbureau\\views\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB5706FE-8BA4-E566-CAC8-ED0E752CBFB0}|UA3_ProgrammationBureau\\UA3_ProgrammationBureau.csproj|solutionrelative:ua3_programmationbureau\\views\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB5706FE-8BA4-E566-CAC8-ED0E752CBFB0}|UA3_ProgrammationBureau\\UA3_ProgrammationBureau.csproj|d:\\la cit\u00E9\\session hiver\\programmation bureau\\mesprojets\\ua3_programmationbureau\\ua3_programmationbureau\\models\\livre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB5706FE-8BA4-E566-CAC8-ED0E752CBFB0}|UA3_ProgrammationBureau\\UA3_ProgrammationBureau.csproj|solutionrelative:ua3_programmationbureau\\models\\livre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB5706FE-8BA4-E566-CAC8-ED0E752CBFB0}|UA3_ProgrammationBureau\\UA3_ProgrammationBureau.csproj|d:\\la cit\u00E9\\session hiver\\programmation bureau\\mesprojets\\ua3_programmationbureau\\ua3_programmationbureau\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BB5706FE-8BA4-E566-CAC8-ED0E752CBFB0}|UA3_ProgrammationBureau\\UA3_ProgrammationBureau.csproj|solutionrelative:ua3_programmationbureau\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB5706FE-8BA4-E566-CAC8-ED0E752CBFB0}|UA3_ProgrammationBureau\\UA3_ProgrammationBureau.csproj|d:\\la cit\u00E9\\session hiver\\programmation bureau\\mesprojets\\ua3_programmationbureau\\ua3_programmationbureau\\resources\\styles\\mauibasestyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BB5706FE-8BA4-E566-CAC8-ED0E752CBFB0}|UA3_ProgrammationBureau\\UA3_ProgrammationBureau.csproj|solutionrelative:ua3_programmationbureau\\resources\\styles\\mauibasestyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB5706FE-8BA4-E566-CAC8-ED0E752CBFB0}|UA3_ProgrammationBureau\\UA3_ProgrammationBureau.csproj|d:\\la cit\u00E9\\session hiver\\programmation bureau\\mesprojets\\ua3_programmationbureau\\ua3_programmationbureau\\services\\bibliothequeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB5706FE-8BA4-E566-CAC8-ED0E752CBFB0}|UA3_ProgrammationBureau\\UA3_ProgrammationBureau.csproj|solutionrelative:ua3_programmationbureau\\services\\bibliothequeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB5706FE-8BA4-E566-CAC8-ED0E752CBFB0}|UA3_ProgrammationBureau\\UA3_ProgrammationBureau.csproj|d:\\la cit\u00E9\\session hiver\\programmation bureau\\mesprojets\\ua3_programmationbureau\\ua3_programmationbureau\\models\\emprunt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB5706FE-8BA4-E566-CAC8-ED0E752CBFB0}|UA3_ProgrammationBureau\\UA3_ProgrammationBureau.csproj|solutionrelative:ua3_programmationbureau\\models\\emprunt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 340,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Livre.cs",
+              "DocumentMoniker": "D:\\la cit\u00E9\\Session hiver\\programmation Bureau\\MesProjets\\UA3_ProgrammationBureau\\UA3_ProgrammationBureau\\Models\\Livre.cs",
+              "RelativeDocumentMoniker": "UA3_ProgrammationBureau\\Models\\Livre.cs",
+              "ToolTip": "D:\\la cit\u00E9\\Session hiver\\programmation Bureau\\MesProjets\\UA3_ProgrammationBureau\\UA3_ProgrammationBureau\\Models\\Livre.cs",
+              "RelativeToolTip": "UA3_ProgrammationBureau\\Models\\Livre.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T19:23:52.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MauiBaseStyles.xaml",
+              "DocumentMoniker": "D:\\la cit\u00E9\\Session hiver\\programmation Bureau\\MesProjets\\UA3_ProgrammationBureau\\UA3_ProgrammationBureau\\Resources\\Styles\\MauiBaseStyles.xaml",
+              "RelativeDocumentMoniker": "UA3_ProgrammationBureau\\Resources\\Styles\\MauiBaseStyles.xaml",
+              "ToolTip": "D:\\la cit\u00E9\\Session hiver\\programmation Bureau\\MesProjets\\UA3_ProgrammationBureau\\UA3_ProgrammationBureau\\Resources\\Styles\\MauiBaseStyles.xaml",
+              "RelativeToolTip": "UA3_ProgrammationBureau\\Resources\\Styles\\MauiBaseStyles.xaml",
+              "ViewState": "AgIAAGMBAAAAAAAAAAAawG0BAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-23T16:21:03.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "D:\\la cit\u00E9\\Session hiver\\programmation Bureau\\MesProjets\\UA3_ProgrammationBureau\\UA3_ProgrammationBureau\\Views\\MainPage.xaml",
+              "RelativeDocumentMoniker": "UA3_ProgrammationBureau\\Views\\MainPage.xaml",
+              "ToolTip": "D:\\la cit\u00E9\\Session hiver\\programmation Bureau\\MesProjets\\UA3_ProgrammationBureau\\UA3_ProgrammationBureau\\Views\\MainPage.xaml",
+              "RelativeToolTip": "UA3_ProgrammationBureau\\Views\\MainPage.xaml",
+              "ViewState": "AgIAADUAAAAAAAAAAAAuwEEAAAB1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-17T06:34:12.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "D:\\la cit\u00E9\\Session hiver\\programmation Bureau\\MesProjets\\UA3_ProgrammationBureau\\UA3_ProgrammationBureau\\Views\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "UA3_ProgrammationBureau\\Views\\MainPage.xaml.cs",
+              "ToolTip": "D:\\la cit\u00E9\\Session hiver\\programmation Bureau\\MesProjets\\UA3_ProgrammationBureau\\UA3_ProgrammationBureau\\Views\\MainPage.xaml.cs",
+              "RelativeToolTip": "UA3_ProgrammationBureau\\Views\\MainPage.xaml.cs",
+              "ViewState": "AgIAAF8DAAAAAAAAAAAqwGsDAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T08:21:14.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Emprunt.cs",
+              "DocumentMoniker": "D:\\la cit\u00E9\\Session hiver\\programmation Bureau\\MesProjets\\UA3_ProgrammationBureau\\UA3_ProgrammationBureau\\Models\\Emprunt.cs",
+              "RelativeDocumentMoniker": "UA3_ProgrammationBureau\\Models\\Emprunt.cs",
+              "ToolTip": "D:\\la cit\u00E9\\Session hiver\\programmation Bureau\\MesProjets\\UA3_ProgrammationBureau\\UA3_ProgrammationBureau\\Models\\Emprunt.cs",
+              "RelativeToolTip": "UA3_ProgrammationBureau\\Models\\Emprunt.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAswB8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T10:36:34.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BibliothequeService.cs",
+              "DocumentMoniker": "D:\\la cit\u00E9\\Session hiver\\programmation Bureau\\MesProjets\\UA3_ProgrammationBureau\\UA3_ProgrammationBureau\\Services\\BibliothequeService.cs",
+              "RelativeDocumentMoniker": "UA3_ProgrammationBureau\\Services\\BibliothequeService.cs",
+              "ToolTip": "D:\\la cit\u00E9\\Session hiver\\programmation Bureau\\MesProjets\\UA3_ProgrammationBureau\\UA3_ProgrammationBureau\\Services\\BibliothequeService.cs",
+              "RelativeToolTip": "UA3_ProgrammationBureau\\Services\\BibliothequeService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwD8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T10:06:02.817Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 142,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

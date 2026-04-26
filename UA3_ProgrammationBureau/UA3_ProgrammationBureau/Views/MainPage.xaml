@@ -1,0 +1,201 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="UA3_ProgrammationBureau.Views.MainPage"
+             Title="Gestion de bibliothèque">
+
+    <Grid RowDefinitions="Auto,Auto,Auto,*,Auto"
+          ColumnDefinitions="200,*"
+          HeightRequest="700"
+          WidthRequest="900">
+
+        <Grid Grid.Row="0" Grid.ColumnSpan="2"
+              Style="{StaticResource AppHeaderStyle}">
+            <HorizontalStackLayout Spacing="10" Padding="10,0">
+                <Image Source="logo.png" WidthRequest="40" HeightRequest="35"/>
+                <Label Text="Gestion de bibliothèque"
+                       Style="{StaticResource AppHeaderTitleStyle}"
+                       VerticalOptions="Center"/>
+            </HorizontalStackLayout>
+        </Grid>
+
+        <HorizontalStackLayout Grid.Row="1" Grid.ColumnSpan="2" Style="{StaticResource TopMenuBarStyle}">
+            <Button Text="Fichier" Clicked="OnFichierButtonClicked"/>
+            <Button Text="Rechercher"/>
+            <Button Text="Aide ?"/>
+        </HorizontalStackLayout>
+
+        <Grid Grid.Row="2" Grid.ColumnSpan="2" BackgroundColor="#A6A6A6" Padding="10,5">
+            <HorizontalStackLayout Spacing="10" HorizontalOptions="Start">
+                <Button x:Name="Ajouter" Text="Ajouter" ImageSource="add.png" Clicked="Ajouter_Clicked" Style="{StaticResource NewButton}" />
+                <Button x:Name="Modifier" Text="Modifier" ImageSource="modifier.png" Clicked="Modifier_Clicked" Style="{StaticResource NewButton}" />
+                <Button x:Name="Supprimer" Text="Supprimer" ImageSource="delete1.png" Clicked="Supprimer_Clicked" Style="{StaticResource NewButton}" />
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout Spacing="10" HorizontalOptions="End">
+                <Entry x:Name="txtRecherche_" WidthRequest="250" Placeholder="Rechercher..." Style="{StaticResource SearchEntryStyle}" />
+                <Button Text="Rechercher" ImageSource="loupe2.png" Clicked="Rechercher_Clicked" Style="{StaticResource NewButton}" />
+            </HorizontalStackLayout>
+        </Grid>
+
+        <VerticalStackLayout Grid.Row="3" Grid.Column="0" Style="{StaticResource SideBarStyle}" x:Name="MenuGauche">
+            <VerticalStackLayout x:Name="MenuBoutton" Spacing="2">
+                <Button Text="Livres"            Clicked="AfficherLivres_Clicked"      x:Name="Livres"/>
+                <Button Text="Auteurs"           Clicked="AfficherAuteurs_Clicked"     x:Name="Auteurs"/>
+                <Button Text="Catégories"        Clicked="AfficherCategories_Clicked"  x:Name="Catégories"/>
+                <Button Text="Editeurs"          Clicked="AfficherEditeurs_Clicked"    x:Name="Editeurs"/>
+                <Button Text="Fiches Detail"     Clicked="AfficherFiche_Clicked"       x:Name="Fiches"/>
+                <Button Text="Membres"           Clicked="AfficherMembres_Clicked"     x:Name="Membres"/>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout x:Name="LabelTexte" VerticalOptions="EndAndExpand" Margin="0,20">
+                <Label x:Name="TexboxAffiche" Text="" FontSize="20" FontAttributes="Bold" TextColor="#1F3A5F"
+                       HorizontalTextAlignment="Center" VerticalTextAlignment="Center"
+                       BackgroundColor="#A6A6A6" WidthRequest="180" HeightRequest="100" Margin="5"/>
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+
+        <Grid Grid.Row="3" Grid.Column="1" Padding="15">
+
+            <VerticalStackLayout x:Name="Page_Acceuil" IsVisible="False" HorizontalOptions="Center" VerticalOptions="Center">
+                <Image Source="livrebiblio.png" Aspect="AspectFit" MaximumHeightRequest="350"/>
+            </VerticalStackLayout>
+
+            <Grid x:Name="ZoneGestion" IsVisible="True" RowDefinitions="Auto,*">
+                <Grid x:Name="HeaderGrid" Grid.Row="0" Padding="10" BackgroundColor="LightGray"/>
+                <Grid Grid.Row="1">
+                    <CollectionView x:Name="cvLivres"     SelectionMode="Single" SelectionChanged="OnSelectionChanged" IsVisible="False" ItemTemplate="{StaticResource LivreTemplate}" />
+                    <CollectionView x:Name="cvAuteurs"    SelectionMode="Single" SelectionChanged="OnSelectionChanged" IsVisible="False" ItemTemplate="{StaticResource AuteurTemplate}" />
+                    <CollectionView x:Name="cvCategories" SelectionMode="Single" SelectionChanged="OnSelectionChanged" IsVisible="False" ItemTemplate="{StaticResource CategorieTemplate}" />
+                    <CollectionView x:Name="cvEditeurs"   SelectionMode="Single" SelectionChanged="OnSelectionChanged" IsVisible="False" ItemTemplate="{StaticResource EditeurTemplate}" />
+                    <CollectionView x:Name="cvFiches"     SelectionMode="Single" SelectionChanged="OnSelectionChanged" IsVisible="False" ItemTemplate="{StaticResource FicheTemplate}" />
+                    <CollectionView x:Name="cvMembres"    SelectionMode="Single" SelectionChanged="OnSelectionChanged" IsVisible="False" ItemTemplate="{StaticResource MembreTemplate}" />
+                </Grid>
+            </Grid>
+
+            <VerticalStackLayout x:Name="TabEmprunt" IsVisible="False">
+                <HorizontalStackLayout BackgroundColor="#DCDCDC" Padding="5" Spacing="5">
+                    <Button Text="Liste Emprunt" Clicked="TabListeEmprunt_Clicked" />
+                    <Button Text="Emprunter"     Clicked="TabFormEmprunt_Clicked"/>
+                    <Button Text="Retourner"     Clicked="TabRetour_Clicked"/>
+                </HorizontalStackLayout>
+
+                <Grid Margin="10">
+                    <CollectionView x:Name="cvEmprunts" SelectionMode="Single" SelectionChanged="OnSelectionChanged" IsVisible="False" ItemTemplate="{StaticResource EmpruntTemplate}" />
+
+                    <VerticalStackLayout x:Name="FormEmprunt" IsVisible="False"           Spacing="15" Padding="10">
+                        <Label      Text="Nouvel emprunt"     FontAttributes="Bold"       FontSize="18"/>
+                        <Picker     x:Name="cbMembre"         Title="Sélectionner membre" ItemDisplayBinding="{Binding NomComplet}" />
+                        <Picker     x:Name="cbLivre"          Title="Sélectionner livre"  ItemDisplayBinding="{Binding Titre}" />
+                        <DatePicker x:Name="dpRetourPrevue"   Format="dd/MM/yyyy"/>
+                        <Button     Text="Valider emprunt"    Clicked="AjouterEmprunt_Clicked"/>
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout x:Name="FormRetour"      IsVisible="False"     Spacing="15" Padding="10">
+                        <Label           Text="Retour d’un livre" FontAttributes="Bold" FontSize="18"/>
+                        <Picker          x:Name="cbEmpruntRetour" Title="Sélectionner l'emprunt" ItemDisplayBinding="{Binding EmprunteurLivre}" />
+                        <Button          Text="Valider retour"    Clicked="RetourEmprunt_Clicked"/>
+                    </VerticalStackLayout>
+                </Grid>
+            </VerticalStackLayout>
+
+            <ScrollView x:Name="FormAjout" IsVisible="False">
+                
+                <VerticalStackLayout BackgroundColor="White">
+                    
+                    <HorizontalStackLayout BackgroundColor="#DCDCDC" Padding="5" Spacing="5">
+                        
+                        <Button Text="Livre"         Clicked="TabLivre_Clicked"/>
+                        <Button Text="Auteur"        Clicked="TabAuteur_Clicked"/>
+                        <Button Text="Catégorie"     Clicked="TabCat_Clicked"/>
+                        <Button Text="FicheDetail"   Clicked="TabFicheDetail_Clicked"/>
+                        <Button Text="Editeur"       Clicked="TabEditeur_Clicked"/>
+                        
+                    </HorizontalStackLayout>
+
+                    <Frame BorderColor="#DCDCDC" CornerRadius="0" Padding="15">
+                        <Grid>
+                            <VerticalStackLayout x:Name="TabContentLivre" Spacing="10" IsVisible="True">
+                                
+                                <Label  Text="Nouveau Livre"           FontAttributes="Bold" FontSize="18"/>
+                                <Entry  x:Name="txtTitre"              Placeholder="Titre du livre"/>
+                                <Entry  x:Name="txtPrixLocation"       Placeholder="Prix de location"      Keyboard="Numeric"/>
+                                <Picker x:Name="cbAuteurLivre"        Title="Choisir un auteur"           ItemDisplayBinding="{Binding Nom}" />
+                                <Picker x:Name="cbCategorieLivre"     Title="Choisir une catégorie"       ItemDisplayBinding="{Binding Nom}" />
+                                <Picker x:Name="cbEditeurLivre"       Title="Choisir un éditeur"          ItemDisplayBinding="{Binding Nom}" />
+                                <Picker x:Name="cbFicheDetailLivre"   Title="Choisir une fiche détail"    ItemDisplayBinding="{Binding ISBN}" />
+                                
+                                <HorizontalStackLayout Spacing="10">
+                                    
+                                    <Label Text="Livre disponible" VerticalOptions="Center"/>
+                                    <Switch x:Name="swDisponible" IsToggled="True"/>
+                                    
+                                </HorizontalStackLayout>
+                                <Button Text="Enregistrer Livre" Clicked="AjouterLivre_Clicked"/>
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout x:Name="TabContentAuteur" Spacing="10" IsVisible="False">
+                                
+                                <Label Text="Nouvel Auteur" FontAttributes="Bold" FontSize="18"/>
+                                <Entry x:Name="txtAuteurNom" Placeholder="Nom"/>
+                                <Entry x:Name="txtAuteurPrenom" Placeholder="Prénom"/>
+                                <Entry x:Name="txtPays" Placeholder="Pays"/>
+                                <DatePicker x:Name="dpDateNaissance"/>
+                                <Button Text="Ajouter Auteur" Clicked="AjouterAuteur_Clicked" BackgroundColor="#1F3A5F" TextColor="White"/>
+                                
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout x:Name="TabContentCat" Spacing="10" IsVisible="False">
+                                
+                                <Entry x:Name="txtCategorie" Placeholder="Nom de la catégorie"/>
+                                <Button Text="Ajouter Catégorie" Clicked="AjouterCategorie_Clicked"/>
+                                
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout x:Name="TabContentMembre" Spacing="10" IsVisible="False">
+                                
+                                <Entry x:Name="txtEditeurNom" Placeholder="Nom de l'éditeur"/>
+                                <Entry x:Name="txtEditeurAdresse" Placeholder="Adresse"/>
+                                <Button Text="Ajouter Éditeur" Clicked="AjouterEditeur_Clicked" BackgroundColor="#1F3A5F" TextColor="White"/>
+                                
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout x:Name="TabContentFicheDetail" Spacing="10" IsVisible="False">
+                                
+                                <Picker     x:Name="cbLivreFicheDetail" Title="Livre" ItemDisplayBinding="{Binding Titre}" />
+                                <Entry      x:Name="txtISBN" Placeholder="ISBN"/>
+                                <Entry      x:Name="txtPages" Keyboard="Numeric" Placeholder="Nombre de pages"/>
+                                <DatePicker x:Name="dpDatePublication"/>
+                                <Editor     x:Name="txtResume" HeightRequest="100" Placeholder="Résumé..."/>
+                                <Button     Text="Ajouter Fiche Détail" Clicked="AjouterFicheDetail_Clicked"/>
+                                
+                            </VerticalStackLayout>
+                        </Grid>
+                    </Frame>
+                </VerticalStackLayout>
+            </ScrollView>
+
+            <VerticalStackLayout x:Name="NouveauMembre" IsVisible="False" Padding="20">
+                <Frame BorderColor="#DCDCDC" Padding="20">
+                    
+                    <VerticalStackLayout Spacing="10">
+                        
+                        <Label Text="Nouveau Membre" FontAttributes="Bold" FontSize="18"/>
+                        <Entry x:Name="txtMembreNom" Placeholder="Nom"/>
+                        <Entry x:Name="txtMembrePrenom" Placeholder="Prénom"/>
+                        <Entry x:Name="txtMembreEmail" Placeholder="Email" Keyboard="Email"/>
+                        <Entry x:Name="txtMotDePasse" Placeholder="Mot de passe" IsPassword="True"/>
+                        <Button Text="Ajouter Membre" Clicked="AjouterMembre_Clicked"/>
+                        
+                    </VerticalStackLayout>
+                    
+                </Frame>
+            </VerticalStackLayout>
+
+        </Grid>
+
+        <Grid Grid.Row="4" Grid.ColumnSpan="2" Style="{StaticResource FooterStyle}" HeightRequest="60">
+            <Label Text="© 2026 Bibliothèque - Administration Système" HorizontalOptions="Center" VerticalOptions="Center" TextColor="White"/>
+        </Grid>
+
+    </Grid>
+</ContentPage>
